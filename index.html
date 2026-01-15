@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pizza Order Form</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    form {
+      background: white;
+      width: 500px;
+      padding: 20px;
+      margin: 30px auto;
+      border: 1px solid #ccc;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    .row div {
+      flex: 1;
+    }
+
+    label {
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 5px;
+      margin-top: 5px;
+    }
+
+    .options {
+      margin-bottom: 15px;
+    }
+
+    .flavor {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    input[type="submit"] {
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Pizza Order Form</h1>
+
+  <form>
+
+    <!-- Name -->
+    <div class="row">
+      <div>
+        <label>First Name</label>
+        <input type="text">
+      </div>
+      <div>
+        <label>Last Name</label>
+        <input type="text">
+      </div>
+    </div>
+
+    <!-- Contact Info -->
+    <label>Email Address</label>
+    <input type="text">
+
+    <label>Contact Number</label>
+    <input type="text">
+
+    <label>Preferred Delivery Date</label>
+    <input type="date">
+
+    <!-- Size -->
+    <div class="options">
+      <label>Size</label><br>
+      <input type="radio" name="size"> Small
+      <input type="radio" name="size"> Medium
+      <input type="radio" name="size"> Large
+    </div>
+
+    <!-- Flavor -->
+    <label>Flavor</label>
+
+    <div class="flavor">
+      <input type="checkbox"> Hawaiian (Php 150.00)
+      <select>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+      </select>
+    </div>
+
+    <div class="flavor">
+      <input type="checkbox"> Pepperoni (Php 140.00)
+      <select>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+      </select>
+    </div>
+
+    <div class="flavor">
+      <input type="checkbox"> Vegetable (Php 130.00)
+      <select>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+      </select>
+    </div>
+
+    <!-- Payment -->
+    <label>Credit Card Number</label>
+    <input type="text">
+
+    <label>PIN</label>
+    <input type="password">
+
+    <!-- Notes -->
+    <label>Additional Note</label>
+    <textarea rows="4"></textarea>
+
+    <input type="submit" value="Submit Order">
+
+  </form>
+
+</body>
+</html>
